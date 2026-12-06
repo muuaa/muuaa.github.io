@@ -1,1 +1,6 @@
-{"version":"1.23","code":24}
+{
+  "version": "1.23",
+  "code": 24,
+  "min": 0,
+  "notes": "Health Connect, Quick hide and more"
+}
